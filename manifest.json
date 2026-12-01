@@ -463,7 +463,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Refitter.Core.ReferenceResolutionException",
-      "Summary": "<p sourcefile=\"api/Refitter.Core.ReferenceResolutionException.yml\" sourcestartlinenumber=\"1\">Thrown when an OpenAPI document contains a <code>$ref</code> that Refitter refuses to resolve, such as a\nremote reference (when remote references are disabled) or a local reference that escapes the input\ndocument's directory tree.</p>\n"
+      "Summary": "<p sourcefile=\"api/Refitter.Core.ReferenceResolutionException.yml\" sourcestartlinenumber=\"1\">Thrown when an OpenAPI document contains a <code>$ref</code> that Refitter refuses to resolve, such as a\nremote reference (when remote references are disabled) or a local reference that escapes the input\ndocument's directory tree. URL credentials are removed from the message.</p>\n"
     },
     {
       "type": "ManagedReference",
