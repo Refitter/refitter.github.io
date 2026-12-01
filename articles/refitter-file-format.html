@@ -145,6 +145,7 @@
   &quot;generateDefaultAdditionalProperties&quot;: true, // Optional. default=true
   &quot;forceAdditionalProperties&quot;: false, // Optional. default=false
   &quot;allowRemoteReferences&quot;: false, // Optional. Default=false. When true, remote http/https $ref references inside the document are resolved
+  &quot;allowEmptyLeadingRouteParameters&quot;: false, // Optional. Default=false. Only safe when callers never pass an empty or null value for the leading path parameter
   &quot;silent&quot;: false, // Optional. Default=false. Suppress all console output when running the CLI tool. Errors are still reported through the exit code
   &quot;operationNameGenerator&quot;: &quot;Default&quot;, // Optional. May be one of Default, MultipleClientsFromOperationId, MultipleClientsFromPathSegments, MultipleClientsFromFirstTagAndOperationId, MultipleClientsFromFirstTagAndOperationName, MultipleClientsFromFirstTagAndPathSegments, SingleClientFromOperationId, SingleClientFromPathSegments
   &quot;immutableRecords&quot;: false,
@@ -269,6 +270,7 @@
 <li><code>generateDefaultAdditionalProperties</code>: Set to <code>false</code> to skip default additional properties. Default is <code>true</code></li>
 <li><code>forceAdditionalProperties</code>: Set to <code>true</code> to generate additional properties (<code>[JsonExtensionData]</code>) on every contract, even when the schema sets <code>additionalProperties: false</code>. Useful for read-modify-write clients that must round-trip fields unknown to an older spec. Schema-valued additional properties are left unchanged. Takes precedence over <code>generateDefaultAdditionalProperties</code>. Default is <code>false</code></li>
 <li><code>allowRemoteReferences</code>: When <code>true</code>, remote (<code>http</code>/<code>https</code>) <code>$ref</code> references inside the document are resolved. Disabled by default to prevent generation-time SSRF and remote file inclusion. Local <code>$ref</code> references are always confined to the input document's directory tree. Symbolic links in the input document and referenced files are rejected. Default is <code>false</code></li>
+<li><code>allowEmptyLeadingRouteParameters</code>: Set to <code>true</code> to accept route templates whose leading path parameter could be empty at runtime, for example <code>/{id}/host/capture</code> with a string <code>id</code>. Disabled by default because such a route becomes a network-path reference (<code>//host/capture</code>) when the value is empty. Only enable this when callers never pass an empty or null value for that parameter. Default is <code>false</code></li>
 <li><code>silent</code>: Set to <code>true</code> to suppress all console output when running the CLI tool. Errors are still reported through the exit code. Default is <code>false</code></li>
 <li><code>operationNameGenerator</code>: The NSwag <code>IOperationNameGenerator</code> implementation to use. See <a href="https://refitter.github.io/api/Refitter.Core.OperationNameGeneratorTypes.html">https://refitter.github.io/api/Refitter.Core.OperationNameGeneratorTypes.html</a></li>
 <li><code>immutableRecords</code>: Set to <code>true</code> to generate contracts as immutable records instead of classes. Default is <code>false</code></li>
@@ -516,6 +518,10 @@
         &quot;allowRemoteReferences&quot;: {
             &quot;type&quot;: &quot;boolean&quot;,
             &quot;description&quot;: &quot;When true, remote (http/https) $ref references inside the document are resolved. Disabled by default to prevent generation-time SSRF and remote file inclusion. Local $ref references are always confined to the input document's directory tree.&quot;
+        },
+        &quot;allowEmptyLeadingRouteParameters&quot;: {
+            &quot;type&quot;: &quot;boolean&quot;,
+            &quot;description&quot;: &quot;Accept route templates whose leading path parameter could be empty. Disabled by default because such a route becomes a network-path reference when the value is empty. Only safe when callers never pass an empty or null value for that parameter.&quot;
         },
         &quot;silent&quot;: {
             &quot;type&quot;: &quot;boolean&quot;,

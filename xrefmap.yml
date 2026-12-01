@@ -2345,6 +2345,19 @@ references:
   isSpec: "True"
   fullName: Refitter.Core.RefitGeneratorSettings.AdditionalNamespaces
   nameWithType: RefitGeneratorSettings.AdditionalNamespaces
+- uid: Refitter.Core.RefitGeneratorSettings.AllowEmptyLeadingRouteParameters
+  name: AllowEmptyLeadingRouteParameters
+  href: api/Refitter.Core.RefitGeneratorSettings.html#Refitter_Core_RefitGeneratorSettings_AllowEmptyLeadingRouteParameters
+  commentId: P:Refitter.Core.RefitGeneratorSettings.AllowEmptyLeadingRouteParameters
+  fullName: Refitter.Core.RefitGeneratorSettings.AllowEmptyLeadingRouteParameters
+  nameWithType: RefitGeneratorSettings.AllowEmptyLeadingRouteParameters
+- uid: Refitter.Core.RefitGeneratorSettings.AllowEmptyLeadingRouteParameters*
+  name: AllowEmptyLeadingRouteParameters
+  href: api/Refitter.Core.RefitGeneratorSettings.html#Refitter_Core_RefitGeneratorSettings_AllowEmptyLeadingRouteParameters_
+  commentId: Overload:Refitter.Core.RefitGeneratorSettings.AllowEmptyLeadingRouteParameters
+  isSpec: "True"
+  fullName: Refitter.Core.RefitGeneratorSettings.AllowEmptyLeadingRouteParameters
+  nameWithType: RefitGeneratorSettings.AllowEmptyLeadingRouteParameters
 - uid: Refitter.Core.RefitGeneratorSettings.AllowRemoteReferences
   name: AllowRemoteReferences
   href: api/Refitter.Core.RefitGeneratorSettings.html#Refitter_Core_RefitGeneratorSettings_AllowRemoteReferences
