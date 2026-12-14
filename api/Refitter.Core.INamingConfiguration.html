@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -85,7 +91,8 @@
 
 
   <h1 id="Refitter_Core_INamingConfiguration" data-uid="Refitter.Core.INamingConfiguration" class="text-break">
-Interface INamingConfiguration  <a class="header-action link-secondary" title="View source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L6"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Interface INamingConfiguration</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L6"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -117,11 +124,11 @@ Interface INamingConfiguration  <a class="header-action link-secondary" title="V
 </h2>
 
 
-  <a id="Refitter_Core_INamingConfiguration_AdditionalNamespaces_" data-uid="Refitter.Core.INamingConfiguration.AdditionalNamespaces*"></a>
+  <a id="Refitter_Core_INamingConfiguration_AdditionalNamespaces_" data-uid="Refitter.Core.INamingConfiguration.AdditionalNamespaces*" data-overload></a>
 
   <h3 id="Refitter_Core_INamingConfiguration_AdditionalNamespaces" data-uid="Refitter.Core.INamingConfiguration.AdditionalNamespaces">
-  AdditionalNamespaces
-  <a class="header-action link-secondary" title="View source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L36"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AdditionalNamespaces</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L36"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets additional namespaces to include in generated types.</p>
@@ -149,43 +156,11 @@ Interface INamingConfiguration  <a class="header-action link-secondary" title="V
 
 
 
-  <a id="Refitter_Core_INamingConfiguration_ContractTypeSuffix_" data-uid="Refitter.Core.INamingConfiguration.ContractTypeSuffix*"></a>
-
-  <h3 id="Refitter_Core_INamingConfiguration_ContractTypeSuffix" data-uid="Refitter.Core.INamingConfiguration.ContractTypeSuffix">
-  ContractTypeSuffix
-  <a class="header-action link-secondary" title="View source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L21"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Gets the suffix to append to all generated contract type names.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">string? ContractTypeSuffix { get; }</code></pre>
-  </div>
-
-
-
-
-
-  <h4 class="section">Property Value</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-  <a id="Refitter_Core_INamingConfiguration_ContractsNamespace_" data-uid="Refitter.Core.INamingConfiguration.ContractsNamespace*"></a>
+  <a id="Refitter_Core_INamingConfiguration_ContractsNamespace_" data-uid="Refitter.Core.INamingConfiguration.ContractsNamespace*" data-overload></a>
 
   <h3 id="Refitter_Core_INamingConfiguration_ContractsNamespace" data-uid="Refitter.Core.INamingConfiguration.ContractsNamespace">
-  ContractsNamespace
-  <a class="header-action link-secondary" title="View source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L31"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ContractsNamespace</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L31"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the namespace for the generated contracts.</p>
@@ -213,11 +188,43 @@ Interface INamingConfiguration  <a class="header-action link-secondary" title="V
 
 
 
-  <a id="Refitter_Core_INamingConfiguration_ExcludeNamespaces_" data-uid="Refitter.Core.INamingConfiguration.ExcludeNamespaces*"></a>
+  <a id="Refitter_Core_INamingConfiguration_ContractTypeSuffix_" data-uid="Refitter.Core.INamingConfiguration.ContractTypeSuffix*" data-overload></a>
+
+  <h3 id="Refitter_Core_INamingConfiguration_ContractTypeSuffix" data-uid="Refitter.Core.INamingConfiguration.ContractTypeSuffix">
+    <span dir="auto">ContractTypeSuffix</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L21"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the suffix to append to all generated contract type names.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">string? ContractTypeSuffix { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Refitter_Core_INamingConfiguration_ExcludeNamespaces_" data-uid="Refitter.Core.INamingConfiguration.ExcludeNamespaces*" data-overload></a>
 
   <h3 id="Refitter_Core_INamingConfiguration_ExcludeNamespaces" data-uid="Refitter.Core.INamingConfiguration.ExcludeNamespaces">
-  ExcludeNamespaces
-  <a class="header-action link-secondary" title="View source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L41"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ExcludeNamespaces</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L41"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets namespaces to exclude from generated types.</p>
@@ -245,11 +252,11 @@ Interface INamingConfiguration  <a class="header-action link-secondary" title="V
 
 
 
-  <a id="Refitter_Core_INamingConfiguration_Namespace_" data-uid="Refitter.Core.INamingConfiguration.Namespace*"></a>
+  <a id="Refitter_Core_INamingConfiguration_Namespace_" data-uid="Refitter.Core.INamingConfiguration.Namespace*" data-overload></a>
 
   <h3 id="Refitter_Core_INamingConfiguration_Namespace" data-uid="Refitter.Core.INamingConfiguration.Namespace">
-  Namespace
-  <a class="header-action link-secondary" title="View source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L26"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Namespace</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L26"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the namespace for the generated code.</p>
@@ -277,11 +284,11 @@ Interface INamingConfiguration  <a class="header-action link-secondary" title="V
 
 
 
-  <a id="Refitter_Core_INamingConfiguration_Naming_" data-uid="Refitter.Core.INamingConfiguration.Naming*"></a>
+  <a id="Refitter_Core_INamingConfiguration_Naming_" data-uid="Refitter.Core.INamingConfiguration.Naming*" data-overload></a>
 
   <h3 id="Refitter_Core_INamingConfiguration_Naming" data-uid="Refitter.Core.INamingConfiguration.Naming">
-  Naming
-  <a class="header-action link-secondary" title="View source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L11"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Naming</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L11"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the naming settings.</p>
@@ -309,11 +316,11 @@ Interface INamingConfiguration  <a class="header-action link-secondary" title="V
 
 
 
-  <a id="Refitter_Core_INamingConfiguration_PropertyNamingPolicy_" data-uid="Refitter.Core.INamingConfiguration.PropertyNamingPolicy*"></a>
+  <a id="Refitter_Core_INamingConfiguration_PropertyNamingPolicy_" data-uid="Refitter.Core.INamingConfiguration.PropertyNamingPolicy*" data-overload></a>
 
   <h3 id="Refitter_Core_INamingConfiguration_PropertyNamingPolicy" data-uid="Refitter.Core.INamingConfiguration.PropertyNamingPolicy">
-  PropertyNamingPolicy
-  <a class="header-action link-secondary" title="View source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L16"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">PropertyNamingPolicy</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/christianhelle/refitter/blob/main/src/Refitter.Core/Settings/INamingConfiguration.cs/#L16"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets how generated contract properties are named.</p>
